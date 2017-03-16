@@ -62,10 +62,11 @@ Don't be daunted by the length of this tutorial. I'm very thorough and I explain
 4. Scroll all the way down to the Billing section, and click on "Add Credit Card."
 A credit card is required to be able to add the necessary add-ons (even the free ones).
 
-### Download and install the Heroku toolbelt for your OS
-Instructions for Windows: https://toolbelt.heroku.com/windows
+### Download and install the Heroku CLI for your OS
 
-Instructions for Mac: https://toolbelt.heroku.com/osx
+The Heroku Command Line Interface (CLI) was formerly known as the Heroku Toolbelt.
+
+Heroku CLI Installation instructions for Windows and Mac: https://devcenter.heroku.com/articles/heroku-cli
 
 ### Set up your Heroku account on your local machine
 
