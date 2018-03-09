@@ -31,6 +31,7 @@ You'll then need to make it executable:
 ```bash
 chmod 755 .git/hooks/pre-push
 ```
+Note that this will only work if you deploy to Heroku with `git push heroku master` from the local repository that contains the `pre-push` git hook.
 
 Other similar and some more robust solutions:
 
